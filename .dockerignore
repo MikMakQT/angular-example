@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 
 node_modules
 dist
@@ -8,14 +7,3 @@ dist
 .idea
 coverage
 .angular
-=======
-
-node_modules
-dist
-.git
-.gitignore
-.vscode
-.idea
-coverage
-.angular
->>>>>>> 5a6cfb739624f6582fc701177e711bc89d46bf84
